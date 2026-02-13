@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: #3c3c3c;
+    color: white;
+}
+
+    body{
+        height: 92vh;
+        width: 100vw;
+    }
+
+        #slide{
+            position: relative;
+            height: 100%;
+            width: 100vw;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            flex-direction: column;
+        }
+
+            #playArea{
+                height: 400px;
+                width: 399px;
+                display: flex;
+                align-items: center;
+                justify-content: space-around;
+                flex-wrap: wrap;
+            }
+
+                .btns{
+                    height: 100px;
+                    width: 100px;
+                    cursor: pointer;
+                    border-radius: 5px;
+                    font-size: 50px;
+                    color: rgba(128, 128, 128, 0.271);
+                }
+
+            .restart{
+                height: 50px;
+                width: 250px;
+                border-radius: 10px;
+                letter-spacing: 2px;
+            }
+
+        #won{
+            position: fixed;
+            height: fit-content;
+            width: fit-content;
+            padding: 50px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 15px;
+            background-color: #3c3c3c;
+            z-index: 101;
+        }
+
+            #won h1{
+                text-align: center;
+            }
+
+.blur{
+    filter: blur(4px);
+}
+
+@media (max-width: 500px) {
+    #playArea{
+        height: 300px;
+        width: 299px;
+    }
+
+        .btns{
+            height: 90px;
+            width: 90px;
+        }
+}
